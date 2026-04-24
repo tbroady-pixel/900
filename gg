@@ -1,0 +1,38 @@
+#include <kipr/wombat.h>
+
+int main()
+{
+
+    enable_servos();
+
+    set_servo_position(3, 970);
+    msleep(2500);
+
+    motor(2,150);
+    motor(3,150);
+    msleep(3000);
+
+
+    motor(2,0);
+    motor(3,250);
+    msleep(500);
+
+
+    motor(2,-50);
+    motor(3,-50);
+    msleep(600);
+
+    motor(2,150);
+    motor(3,150);
+    msleep(2250);
+   
+     motor(2,0);
+    motor(3,250);
+    msleep(1500);
+
+
+    ao();
+
+    return 0;
+
+}
